@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Feedback Submitted</title></head>
+<body style="font-family: Arial, sans-serif; max-width:800px; margin:2rem auto;">
+  <h1>Thanks for your feedback!</h1>
+  <p><strong>Name:</strong> {{ name or '—' }}</p>
+  <p><strong>Email:</strong> {{ email or '—' }}</p>
+  <h3>Analysis</h3>
+  <p><strong>Sentiment:</strong> {{ analysis.sentiment }}</p>
+  <p><strong>Category:</strong> {{ analysis.category }}</p>
+  <p><strong>Summary:</strong> {{ analysis.summary }}</p>
+  <hr>
+  <p><a href="/">Submit another feedback</a> • <a href="/admin">Admin view</a></p>
+</body>
+</html>
